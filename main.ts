@@ -1,12 +1,13 @@
 // Funniest One-Line Programmer Horoscope — u-kiencx
-// Writes a single horoscope line (153 chars, gate is 1-159) to /output/entry.txt.
-// Mercury retrograde framing keeps the horoscope voice; the second beat
-// flips it: a rollback that works perfectly is how you know it restored
-// the wrong backup. Real dev nightmare, no stock jokes in it.
+// Writes a single horoscope line (130 chars, verified by running it,
+// gate is 1-159) to /output/entry.txt.
+// Saturn retrograde framing keeps the horoscope voice in second person;
+// the second beat flips twice: the 'fix later' commit is yours, and it
+// was written yesterday. Real dev nightmare, no stock jokes in it.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const HOROSCOPE =
-  "Mercury in retrograde crosses your database migration at noon. The rollback will work perfectly, which is how you will know it restored the wrong backup.";
+  "Saturn retrogrades over your git history at 02:47. You will find the commit that says 'fix later'. It was yours. It was yesterday.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 // The gate refuses anything outside 1-159 chars, so fail loudly here
